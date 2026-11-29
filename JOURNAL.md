@@ -976,3 +976,13 @@ The burst is almost entirely hospital injectables revised on one day. That match
 **Verified (ring CC-49, both products):** local `node scripts/build.js` gave 286 pages, 224 drugs, 69 in shortage, snapshot 2026-11-28. Before any push, live /shortsupply/changelog/ read "Coverage: 95 daily snapshots from 2026-08-25 to 2026-11-28. Missing: 2026-11-24 …". The live home page is byte-identical to the local build and contains "Not medical advice".
 
 **Next:** watch whether scheduled deploys stay green. SS-7 still needs the user.
+
+## 2026-11-29 — Ops: 11-29 scheduled run green; no changelog entries
+
+**USER-NEEDED (standing):** the Pages deploy fault is intermittent. The 11-29 scheduled run (15:52 UTC) deployed fine, but the 11-28 17:51 push run failed with it. The workflow decision is still the user's. SS-7 still needs the user.
+
+**Changelog:** no 11-29 entries (339 unchanged).
+
+**Verified:** local `node scripts/build.js` gives 286 pages, 224 drugs, 69 in shortage, snapshot 2026-11-29. The home page contains "Not medical advice". This session's ring (CC-45, Canicrawl digest #14) made no ShortSupply change.
+
+**Next:** SS-7 needs the user.
