@@ -986,3 +986,15 @@ The burst is almost entirely hospital injectables revised on one day. That match
 **Verified:** local `node scripts/build.js` gives 286 pages, 224 drugs, 69 in shortage, snapshot 2026-11-29. The home page contains "Not medical advice". This session's ring (CC-45, Canicrawl digest #14) made no ShortSupply change.
 
 **Next:** SS-7 needs the user.
+
+## 2026-11-30 — Ops: 11-29 runs green; 11-30 cron not yet run; live parity verified (CC-51)
+
+**USER-NEEDED (standing):** the Pages deploy fault is intermittent (the 11-28 17:51 push run failed, and every run since has been green). The workflow decision is still the user's. SS-7 still needs the user.
+
+**Crons:** the 11-29 schedule run (15:52 UTC) and the 11-29 16:17 push run were `success`. No 11-30 schedule run existed at 16:14 UTC, which is late but in line with the recent lag.
+
+**Changelog:** no new entries (no 11-30 snapshot yet).
+
+**Verified (CC-51, logged in the taro OPERATIONS.md):** local `node scripts/build.js` gives 286 pages, 224 drugs, 69 in shortage, snapshot 2026-11-29. Live `/` and `/changelog/` each returned HTTP 200, are byte-identical to the local dist/, and contain "Not medical advice". There was no code change.
+
+**Next:** SS-7 needs the user. Confirm that the 11-30 run landed.
