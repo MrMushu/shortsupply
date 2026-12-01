@@ -998,3 +998,13 @@ The burst is almost entirely hospital injectables revised on one day. That match
 **Verified (CC-51, logged in the taro OPERATIONS.md):** local `node scripts/build.js` gives 286 pages, 224 drugs, 69 in shortage, snapshot 2026-11-29. Live `/` and `/changelog/` each returned HTTP 200, are byte-identical to the local dist/, and contain "Not medical advice". There was no code change.
 
 **Next:** SS-7 needs the user. Confirm that the 11-30 run landed.
+
+## 2026-12-01 — Ops: 11-30 crawl landed, scheduled deploy failed (Pages fault); redeploy via ops push (CC-52)
+
+**USER-NEEDED (standing, recurring):** the 11-30 schedule run (19:44 UTC) crawled and committed the 11-30 snapshot, then failed at "Deploy to GitHub Pages" (the CC-46 fault, which also hit Canicrawl the same day). The workflow decision is still the user's. SS-7 still needs the user.
+
+**Changelog:** no 11-30 entries (339 unchanged).
+
+**Verified (CC-52, logged in the taro OPERATIONS.md):** the local `node scripts/build.js` gives 286 pages, 224 drugs, 69 in shortage, snapshot 2026-11-30. The local /changelog/ reads "97 daily snapshots from 2026-08-25 to 2026-11-30". Before the push, live /changelog/ still read "96 … to 2026-11-29". This push retriggers the deploy, and I check the live result in the addendum. There was no code change.
+
+**Next:** SS-7 needs the user. Watch whether the scheduled deploys go green again.
