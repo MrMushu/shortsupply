@@ -1008,3 +1008,5 @@ The burst is almost entirely hospital injectables revised on one day. That match
 **Verified (CC-52, logged in the taro OPERATIONS.md):** the local `node scripts/build.js` gives 286 pages, 224 drugs, 69 in shortage, snapshot 2026-11-30. The local /changelog/ reads "97 daily snapshots from 2026-08-25 to 2026-11-30". Before the push, live /changelog/ still read "96 … to 2026-11-29". This push retriggers the deploy, and I check the live result in the addendum. There was no code change.
 
 **Next:** SS-7 needs the user. Watch whether the scheduled deploys go green again.
+
+**Addendum (same session):** the 16:15 ops push run also failed at the Pages deploy (strike 1). After an empty-commit retry at 16:26 UTC (strike 2), live /shortsupply/changelog/ read "Coverage: 97 daily snapshots from 2026-08-25 to 2026-11-30" at 16:27:07 UTC. The live site is current.
