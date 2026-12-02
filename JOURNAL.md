@@ -1010,3 +1010,15 @@ The burst is almost entirely hospital injectables revised on one day. That match
 **Next:** SS-7 needs the user. Watch whether the scheduled deploys go green again.
 
 **Addendum (same session):** the 16:15 ops push run also failed at the Pages deploy (strike 1). After an empty-commit retry at 16:26 UTC (strike 2), live /shortsupply/changelog/ read "Coverage: 97 daily snapshots from 2026-08-25 to 2026-11-30" at 16:27:07 UTC. The live site is current.
+
+## 2026-12-02 — Ops: 12-01 run never created (day lost); 12-02 run green and live; 17 changelog entries (CC-53)
+
+**USER-NEEDED:** no 12-01 schedule run was created, so the 12-01 snapshot is permanently missing (/changelog/ now lists "Missing: 2026-11-24, 2026-12-01"). Recovery would have needed a same-day workflow_dispatch by the user. Standing: the Pages deploy fault workflow decision, and SS-7.
+
+**Crons:** the 12-02 schedule run (03:36 UTC) concluded `success`, deploy included. Both 12-01 push runs after the strike-2 retry were green.
+
+**Changelog:** 339 → 356 (+17, all dated 12-02, covering two days because 12-01 is missing). New to the list as discontinuing: Cyclosporine Capsule and Raloxifene Hydrochloride Tablet. Removed from the list (were discontinuing): Phenoxybenzamine Hydrochloride Capsule and Nilutamide Tablet; the archive keeps them on /graveyard/. There were 13 availability-text revisions, mostly hospital injectables (furosemide, dextrose 5%/10% with 3 each, sodium bicarbonate, dexmedetomidine, midazolam, lidocaine, atropine, dopamine). That is another revision burst worth noting for SS-7, stated factually.
+
+**Verified (CC-53, logged in the taro OPERATIONS.md):** local `node scripts/build.js` gives 288 pages, 224 drugs, 69 in shortage, snapshot 2026-12-02. Live `/` and `/changelog/` each returned HTTP 200 and are byte-identical to local dist/. "Not medical advice" is present on both. There was no code change.
+
+**Next:** SS-7 needs the user.
