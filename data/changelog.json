@@ -2037,6 +2037,108 @@
    "drug": "Abacavir Sulfate Injection",
    "kind": "removed",
    "from": "discontinuing"
+  },
+  {
+   "date": "2026-12-02",
+   "drug": "Dopamine Hydrochloride Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-02",
+   "drug": "Lidocaine Hydrochloride Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-02",
+   "drug": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-02",
+   "drug": "Atropine Sulfate Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-02",
+   "drug": "Dexmedetomidine Hydrochloride Injection",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-02",
+   "drug": "Carboplatin Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-02",
+   "drug": "Clindamycin Phosphate Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-02",
+   "drug": "Midazolam Hydrochloride Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-02",
+   "drug": "Furosemide Injection",
+   "kind": "availability",
+   "count": 3
+  },
+  {
+   "date": "2026-12-02",
+   "drug": "Dextrose Monohydrate 5% Injection",
+   "kind": "availability",
+   "count": 3
+  },
+  {
+   "date": "2026-12-02",
+   "drug": "Sodium Bicarbonate Injection",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-02",
+   "drug": "Dextrose Monohydrate 10% Injection",
+   "kind": "availability",
+   "count": 3
+  },
+  {
+   "date": "2026-12-02",
+   "drug": "Cyclosporine Capsule",
+   "kind": "new",
+   "to": "discontinuing"
+  },
+  {
+   "date": "2026-12-02",
+   "drug": "Propranolol Hydrochloride Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-02",
+   "drug": "Raloxifene Hydrochloride Tablet",
+   "kind": "new",
+   "to": "discontinuing"
+  },
+  {
+   "date": "2026-12-02",
+   "drug": "Phenoxybenzamine Hydrochloride Capsule",
+   "kind": "removed",
+   "from": "discontinuing"
+  },
+  {
+   "date": "2026-12-02",
+   "drug": "Nilutamide Tablet",
+   "kind": "removed",
+   "from": "discontinuing"
   }
  ]
 }
