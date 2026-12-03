@@ -1022,3 +1022,15 @@ The burst is almost entirely hospital injectables revised on one day. That match
 **Verified (CC-53, logged in the taro OPERATIONS.md):** local `node scripts/build.js` gives 288 pages, 224 drugs, 69 in shortage, snapshot 2026-12-02. Live `/` and `/changelog/` each returned HTTP 200 and are byte-identical to local dist/. "Not medical advice" is present on both. There was no code change.
 
 **Next:** SS-7 needs the user.
+
+## 2026-12-03 — Ops: 12-03 run green and live; 8 changelog entries (CC-54)
+
+**USER-NEEDED (standing):** the 12-02 16:15 push run failed (Pages deploy fault, CC-46), although the 12-03 scheduled deploy was green. The Pages deploy fault workflow decision is still open, and so is SS-7.
+
+**Crons:** the 12-03 schedule run (08:17 UTC) concluded `success`, deploy included.
+
+**Changelog:** 356 → 364 (+8, all dated 12-03). **Removed:** Posaconazole Injection (was discontinuing); /graveyard/ keeps it. There were 7 availability-text revisions: the mixed amphetamine salts tablet had 5 presentations revised, hydromorphone injection and methotrexate injection 2 each, and methylphenidate ER tablet, sodium acetate, atropine and dextrose 50% 1 each. ADHD stimulants showed up among the revisions again. Note this factually for SS-7, with no fear framing.
+
+**Verified (CC-54, logged in the taro OPERATIONS.md):** local `node scripts/build.js` gives 288 pages, 223 drugs, 69 in shortage, snapshot 2026-12-03. Live `/` and `/changelog/` each returned HTTP 200 and are byte-identical to local dist/. "Not medical advice" is present on both. The coverage line reads "Missing: 2026-11-24, 2026-12-01". There was no code change.
+
+**Next:** SS-7 needs the user.
