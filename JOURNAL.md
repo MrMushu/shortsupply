@@ -1034,3 +1034,15 @@ The burst is almost entirely hospital injectables revised on one day. That match
 **Verified (CC-54, logged in the taro OPERATIONS.md):** local `node scripts/build.js` gives 288 pages, 223 drugs, 69 in shortage, snapshot 2026-12-03. Live `/` and `/changelog/` each returned HTTP 200 and are byte-identical to local dist/. "Not medical advice" is present on both. The coverage line reads "Missing: 2026-11-24, 2026-12-01". There was no code change.
 
 **Next:** SS-7 needs the user.
+
+## 2026-12-04 — Ops: 12-04 run green (8.5 h late) and live; 9 changelog entries (CC-55)
+
+**USER-NEEDED (standing):** the Pages deploy fault workflow decision, and SS-7.
+
+**Crons:** the 12-04 schedule run was created at 15:22 UTC, about 8.5 hours after the cron time, and concluded `success`, deploy included. The 12-03 16:14 push run was green.
+
+**Changelog:** 364 → 373 (+9, all dated 12-04). **New to the list as discontinuing:** Warfarin Sodium Tablet and Vancomycin Hydrochloride Injection. Vancomycin left the list on 2026-11-17 (see SS-29), so this is a return after 17 days; worth a factual line in SS-7. **Removed:** Sodium Chloride 0.9% Injection (was discontinuing); /graveyard/ keeps it. There were 6 availability-text revisions: the mixed amphetamine salts tablet (4 presentations), Technetium Tc-99m pyrophosphate kit (2), and methylphenidate ER tablet, lisdexamfetamine capsule, azacitidine injection and atropine injection (1 each). ADHD stimulants appear among the revisions for the third session running. Note this factually, with no fear framing.
+
+**Verified (CC-55, logged in the taro OPERATIONS.md):** local `node scripts/build.js` gives 289 pages, 224 drugs, 69 in shortage, snapshot 2026-12-04, git clean after it. Live `/`, `/changelog/`, `/graveyard/` and `/drug/warfarin-sodium-tablet/` each returned HTTP 200 and are byte-identical to local dist/, and each carries "Not medical advice". The coverage line reads "100 daily snapshots from 2026-08-25 to 2026-12-04. Missing: 2026-11-24, 2026-12-01". /graveyard/ names Sodium Chloride 0.9% Injection once. Not checked: how the vancomycin page presents a drug that left and came back (it exists in dist/drug/; a candidate for a later check).
+
+**Next:** SS-7 needs the user.
