@@ -2187,6 +2187,60 @@
    "drug": "Posaconazole Injection",
    "kind": "removed",
    "from": "discontinuing"
+  },
+  {
+   "date": "2026-12-04",
+   "drug": "Methylphenidate Hydrochloride Tablet, Extended Release",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-04",
+   "drug": "Azacitidine Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-04",
+   "drug": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",
+   "kind": "availability",
+   "count": 4
+  },
+  {
+   "date": "2026-12-04",
+   "drug": "Lisdexamfetamine Dimesylate Capsule",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-04",
+   "drug": "Atropine Sulfate Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-04",
+   "drug": "Warfarin Sodium Tablet",
+   "kind": "new",
+   "to": "discontinuing"
+  },
+  {
+   "date": "2026-12-04",
+   "drug": "Technetium TC-99M Pyrophosphate Kit Injection",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-04",
+   "drug": "Vancomycin Hydrochloride Injection",
+   "kind": "new",
+   "to": "discontinuing"
+  },
+  {
+   "date": "2026-12-04",
+   "drug": "Sodium Chloride 0.9% Injection",
+   "kind": "removed",
+   "from": "discontinuing"
   }
  ]
 }
