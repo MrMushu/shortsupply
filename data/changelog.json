@@ -2241,6 +2241,18 @@
    "drug": "Sodium Chloride 0.9% Injection",
    "kind": "removed",
    "from": "discontinuing"
+  },
+  {
+   "date": "2026-12-05",
+   "drug": "Amino Acid Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-05",
+   "drug": "Calcitriol Capsule",
+   "kind": "removed",
+   "from": "discontinuing"
   }
  ]
 }
