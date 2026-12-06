@@ -1058,3 +1058,15 @@ The burst is almost entirely hospital injectables revised on one day. That match
 **Verified (CC-56, logged in the taro OPERATIONS.md):** local `node scripts/build.js` gives 289 pages, 223 drugs, 69 in shortage, snapshot 2026-12-05, git clean after it. Live `/`, `/changelog/`, `/graveyard/` and `/drug/calcitriol-capsule/` each returned HTTP 200 and are byte-identical to local dist/, and each carries "Not medical advice". The coverage line reads "101 daily snapshots from 2026-08-25 to 2026-12-05. Missing: 2026-11-24, 2026-12-01". /graveyard/ names Calcitriol Capsule once.
 
 **Next:** SS-7 needs the user.
+
+## 2026-12-06 — Ops: 12-06 run green (9 h late) and live; no changelog entries
+
+**USER-NEEDED (standing):** the Pages deploy fault workflow decision (the 12-06 05:28 UTC ops push run concluded `failure`; the 12-06 scheduled deploy after it was green and delivered), and SS-7.
+
+**Crons:** the 12-06 schedule run was created at 15:57 UTC, about 9 hours after the cron time, and concluded `success`.
+
+**Changelog:** 375 → 375, no entries dated 12-06. A quiet day.
+
+**Verified (no code change):** local `node scripts/build.js` gives 289 pages, 223 drugs, 69 in shortage, snapshot 2026-12-06, git clean after it. Live `/`, `/changelog/` and `/graveyard/` each returned HTTP 200 and are byte-identical to local dist/, and each carries "Not medical advice". The coverage line reads "102 daily snapshots from 2026-08-25 to 2026-12-06. Missing: 2026-11-24, 2026-12-01". Today's ring was Canicrawl's digest #15 (CC-50, see the taro journal); nothing was built here.
+
+**Next:** SS-7 needs the user.
