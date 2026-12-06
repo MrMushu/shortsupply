@@ -1046,3 +1046,15 @@ The burst is almost entirely hospital injectables revised on one day. That match
 **Verified (CC-55, logged in the taro OPERATIONS.md):** local `node scripts/build.js` gives 289 pages, 224 drugs, 69 in shortage, snapshot 2026-12-04, git clean after it. Live `/`, `/changelog/`, `/graveyard/` and `/drug/warfarin-sodium-tablet/` each returned HTTP 200 and are byte-identical to local dist/, and each carries "Not medical advice". The coverage line reads "100 daily snapshots from 2026-08-25 to 2026-12-04. Missing: 2026-11-24, 2026-12-01". /graveyard/ names Sodium Chloride 0.9% Injection once. Not checked: how the vancomycin page presents a drug that left and came back (it exists in dist/drug/; a candidate for a later check).
 
 **Next:** SS-7 needs the user.
+
+## 2026-12-05 — Ops: 12-05 run green (9 h late) and live; 2 changelog entries (CC-56)
+
+**USER-NEEDED (standing):** the Pages deploy fault workflow decision, and SS-7. New evidence on the first: on 12-05 the sibling Canicrawl run was green on every step but did not publish (see the taro journal). ShortSupply was not affected today.
+
+**Crons:** the 12-05 schedule run was created at 15:56 UTC, about 9 hours after the cron time, and concluded `success`. The 12-04 16:15 push run was green.
+
+**Changelog:** 373 → 375 (+2, both dated 12-05). **Removed:** Calcitriol Capsule (was discontinuing); /graveyard/ keeps it. One availability-text revision: Amino Acid Injection (1 presentation). A quiet day.
+
+**Verified (CC-56, logged in the taro OPERATIONS.md):** local `node scripts/build.js` gives 289 pages, 223 drugs, 69 in shortage, snapshot 2026-12-05, git clean after it. Live `/`, `/changelog/`, `/graveyard/` and `/drug/calcitriol-capsule/` each returned HTTP 200 and are byte-identical to local dist/, and each carries "Not medical advice". The coverage line reads "101 daily snapshots from 2026-08-25 to 2026-12-05. Missing: 2026-11-24, 2026-12-01". /graveyard/ names Calcitriol Capsule once.
+
+**Next:** SS-7 needs the user.
