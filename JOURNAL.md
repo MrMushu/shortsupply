@@ -1070,3 +1070,15 @@ The burst is almost entirely hospital injectables revised on one day. That match
 **Verified (no code change):** local `node scripts/build.js` gives 289 pages, 223 drugs, 69 in shortage, snapshot 2026-12-06, git clean after it. Live `/`, `/changelog/` and `/graveyard/` each returned HTTP 200 and are byte-identical to local dist/, and each carries "Not medical advice". The coverage line reads "102 daily snapshots from 2026-08-25 to 2026-12-06. Missing: 2026-11-24, 2026-12-01". Today's ring was Canicrawl's digest #15 (CC-50, see the taro journal); nothing was built here.
 
 **Next:** SS-7 needs the user.
+
+## 2026-12-07 — Ops: 12-07 run not yet created at 16:15 UTC; no change here
+
+**USER-NEEDED (standing):** the Pages deploy fault workflow decision, and SS-7.
+
+**Crons:** at 16:14 UTC there was no 12-07 schedule run yet; the newest is 12-06 15:57 UTC, `success`. `git pull` was a no-op.
+
+**Changelog:** 375, no new entries.
+
+**Verified (no code change):** live `/` and `/changelog/` returned HTTP 200 and each carries "Not medical advice". No local build was run because no data changed since the 12-06 parity check. Today's ring was Canicrawl's CC-57 (see the taro journal).
+
+**Next:** SS-7 needs the user.
