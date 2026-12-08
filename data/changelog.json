@@ -2253,6 +2253,72 @@
    "drug": "Calcitriol Capsule",
    "kind": "removed",
    "from": "discontinuing"
+  },
+  {
+   "date": "2026-12-08",
+   "drug": "Rocuronium Bromide Injection",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-08",
+   "drug": "Vinorelbine Tartrate Injection",
+   "kind": "new",
+   "to": "discontinuing"
+  },
+  {
+   "date": "2026-12-08",
+   "drug": "Dexamethasone Sodium Phosphate Injection",
+   "kind": "availability",
+   "count": 3
+  },
+  {
+   "date": "2026-12-08",
+   "drug": "Lidocaine Hydrochloride Injection",
+   "kind": "availability",
+   "count": 8
+  },
+  {
+   "date": "2026-12-08",
+   "drug": "Methylprednisolone Acetate Injection",
+   "kind": "availability",
+   "count": 7
+  },
+  {
+   "date": "2026-12-08",
+   "drug": "Dextrose Monohydrate 10% Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-08",
+   "drug": "Dextrose Monohydrate 5% Injection",
+   "kind": "availability",
+   "count": 3
+  },
+  {
+   "date": "2026-12-08",
+   "drug": "Epinephrine Bitartrate, Lidocaine Hydrochloride Injection",
+   "kind": "availability",
+   "count": 3
+  },
+  {
+   "date": "2026-12-08",
+   "drug": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-08",
+   "drug": "Dextrose Monohydrate 70% Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-08",
+   "drug": "Ampicillin Sodium Injection",
+   "kind": "removed",
+   "from": "discontinuing"
   }
  ]
 }
