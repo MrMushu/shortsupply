@@ -2319,6 +2319,24 @@
    "drug": "Ampicillin Sodium Injection",
    "kind": "removed",
    "from": "discontinuing"
+  },
+  {
+   "date": "2026-12-09",
+   "drug": "Lidocaine Hydrochloride Injection",
+   "kind": "availability",
+   "count": 3
+  },
+  {
+   "date": "2026-12-09",
+   "drug": "Rocuronium Bromide Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-09",
+   "drug": "Alglucosidase Alfa Injection",
+   "kind": "new",
+   "to": "in-shortage"
   }
  ]
 }
