@@ -2337,6 +2337,103 @@
    "drug": "Alglucosidase Alfa Injection",
    "kind": "new",
    "to": "in-shortage"
+  },
+  {
+   "date": "2026-12-11",
+   "drug": "Furosemide Injection",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-11",
+   "drug": "Clindamycin Phosphate Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-11",
+   "drug": "Etomidate Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-11",
+   "drug": "Dexmedetomidine Hydrochloride Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-11",
+   "drug": "Atropine Sulfate Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-11",
+   "drug": "Dopamine Hydrochloride Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-11",
+   "drug": "Busulfan Injection",
+   "kind": "new",
+   "to": "discontinuing"
+  },
+  {
+   "date": "2026-12-11",
+   "drug": "Cefdinir Oral Suspension",
+   "kind": "new",
+   "to": "discontinuing"
+  },
+  {
+   "date": "2026-12-11",
+   "drug": "Sodium Acetate Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-11",
+   "drug": "Dextrose Monohydrate 50% Injection",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-11",
+   "drug": "Mupirocin Ointment",
+   "kind": "new",
+   "to": "discontinuing"
+  },
+  {
+   "date": "2026-12-11",
+   "drug": "Pentostatin Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-11",
+   "drug": "Cefdinir Capsule",
+   "kind": "new",
+   "to": "discontinuing"
+  },
+  {
+   "date": "2026-12-11",
+   "drug": "Riluzole Oral Suspension",
+   "kind": "status",
+   "from": "in-shortage",
+   "to": "resolved"
+  },
+  {
+   "date": "2026-12-11",
+   "drug": "Riluzole Oral Suspension",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-11",
+   "drug": "Doxercalciferol Injection",
+   "kind": "removed",
+   "from": "discontinuing"
   }
  ]
 }
