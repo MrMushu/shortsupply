@@ -2434,6 +2434,24 @@
    "drug": "Doxercalciferol Injection",
    "kind": "removed",
    "from": "discontinuing"
+  },
+  {
+   "date": "2026-12-15",
+   "drug": "Midazolam Hydrochloride Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-15",
+   "drug": "Atracurium Besylate Injection",
+   "kind": "new",
+   "to": "discontinuing"
+  },
+  {
+   "date": "2026-12-15",
+   "drug": "Vinblastine Sulfate Injection",
+   "kind": "new",
+   "to": "in-shortage"
   }
  ]
 }
