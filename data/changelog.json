@@ -2452,6 +2452,42 @@
    "drug": "Vinblastine Sulfate Injection",
    "kind": "new",
    "to": "in-shortage"
+  },
+  {
+   "date": "2026-12-16",
+   "drug": "Sterile Water Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-16",
+   "drug": "Morphine Sulfate Injection",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-16",
+   "drug": "Dexamethasone Sodium Phosphate Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-16",
+   "drug": "Dextrose Monohydrate 10% Injection",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-16",
+   "drug": "Hydromorphone Hydrochloride Injection",
+   "kind": "availability",
+   "count": 3
+  },
+  {
+   "date": "2026-12-16",
+   "drug": "Azelaic Acid Aerosol Topical Foam",
+   "kind": "new",
+   "to": "discontinuing"
   }
  ]
 }
