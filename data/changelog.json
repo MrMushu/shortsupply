@@ -2488,6 +2488,18 @@
    "drug": "Azelaic Acid Aerosol Topical Foam",
    "kind": "new",
    "to": "discontinuing"
+  },
+  {
+   "date": "2026-12-17",
+   "drug": "Ifosfamide Injection",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-17",
+   "drug": "Olipudase alfa-rpcp Injection",
+   "kind": "availability",
+   "count": 1
   }
  ]
 }
