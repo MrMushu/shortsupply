@@ -2500,6 +2500,138 @@
    "drug": "Olipudase alfa-rpcp Injection",
    "kind": "availability",
    "count": 1
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Dopamine Hydrochloride Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Rocuronium Bromide Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Atropine Sulfate Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Ropivacaine Hydrochloride Injection",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Morphine Sulfate Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Lidocaine Hydrochloride Injection",
+   "kind": "availability",
+   "count": 4
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Sodium Bicarbonate Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Fentanyl Citrate Injection",
+   "kind": "availability",
+   "count": 3
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Bupivacaine Hydrochloride Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Furosemide Injection",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Methotrexate Sodium Injection",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Carboplatin Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Ifosfamide Injection",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Hydromorphone Hydrochloride Injection",
+   "kind": "availability",
+   "count": 3
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Clindamycin Phosphate Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Dexamethasone Sodium Phosphate Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Sterile Water Injection",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Remifentanil Hydrochloride Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Fondaparinux Sodium Injection",
+   "kind": "new",
+   "to": "discontinuing"
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Methsuximide  Capsule",
+   "kind": "new",
+   "to": "discontinuing"
+  },
+  {
+   "date": "2026-12-18",
+   "drug": "Topotecan Hydrochloride Capsule",
+   "kind": "new",
+   "to": "discontinuing"
   }
  ]
 }
