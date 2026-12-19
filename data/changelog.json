@@ -2632,6 +2632,37 @@
    "drug": "Topotecan Hydrochloride Capsule",
    "kind": "new",
    "to": "discontinuing"
+  },
+  {
+   "date": "2026-12-19",
+   "drug": "Methotrexate Sodium Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-19",
+   "drug": "Dextroamphetamine Transdermal System",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-19",
+   "drug": "Atazanavir Sulfate Capsule",
+   "kind": "new",
+   "to": "discontinuing"
+  },
+  {
+   "date": "2026-12-19",
+   "drug": "Cefotaxime Sodium Powder, for Solution",
+   "kind": "status",
+   "from": "in-shortage",
+   "to": "resolved"
+  },
+  {
+   "date": "2026-12-19",
+   "drug": "Bivalirudin Injection",
+   "kind": "new",
+   "to": "discontinuing"
   }
  ]
 }
