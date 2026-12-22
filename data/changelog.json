@@ -2663,6 +2663,12 @@
    "drug": "Bivalirudin Injection",
    "kind": "new",
    "to": "discontinuing"
+  },
+  {
+   "date": "2026-12-22",
+   "drug": "Carbamazepine Capsule, Extended Release",
+   "kind": "removed",
+   "from": "discontinuing"
   }
  ]
 }
