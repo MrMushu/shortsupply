@@ -2669,6 +2669,24 @@
    "drug": "Carbamazepine Capsule, Extended Release",
    "kind": "removed",
    "from": "discontinuing"
+  },
+  {
+   "date": "2026-12-23",
+   "drug": "Tofacitinib Citrate Tablet, Extended Release",
+   "kind": "new",
+   "to": "discontinuing"
+  },
+  {
+   "date": "2026-12-23",
+   "drug": "Morphine Sulfate Tablet",
+   "kind": "removed",
+   "from": "discontinuing"
+  },
+  {
+   "date": "2026-12-23",
+   "drug": "Mirikizumab-mrkz Injection",
+   "kind": "removed",
+   "from": "discontinuing"
   }
  ]
 }
