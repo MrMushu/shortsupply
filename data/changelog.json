@@ -2687,6 +2687,96 @@
    "drug": "Mirikizumab-mrkz Injection",
    "kind": "removed",
    "from": "discontinuing"
+  },
+  {
+   "date": "2026-12-29",
+   "drug": "Methylprednisolone Acetate Injection",
+   "kind": "availability",
+   "count": 5
+  },
+  {
+   "date": "2026-12-29",
+   "drug": "Bupivacaine Hydrochloride, Epinephrine Bitartrate Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-29",
+   "drug": "Clindamycin Phosphate Injection",
+   "kind": "availability",
+   "count": 5
+  },
+  {
+   "date": "2026-12-29",
+   "drug": "Midazolam Hydrochloride Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-29",
+   "drug": "Atropine Sulfate Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-29",
+   "drug": "Lidocaine Hydrochloride Injection",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-29",
+   "drug": "Dexmedetomidine Hydrochloride Injection",
+   "kind": "availability",
+   "count": 4
+  },
+  {
+   "date": "2026-12-29",
+   "drug": "Furosemide Injection",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-29",
+   "drug": "Hydromorphone Hydrochloride Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-29",
+   "drug": "Dopamine Hydrochloride Injection",
+   "kind": "availability",
+   "count": 1
+  },
+  {
+   "date": "2026-12-29",
+   "drug": "Adalimumab-adbm Injection",
+   "kind": "new",
+   "to": "discontinuing"
+  },
+  {
+   "date": "2026-12-29",
+   "drug": "Sterile Water Irrigant",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-29",
+   "drug": "Amino Acid Injection",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-29",
+   "drug": "Dextrose Monohydrate 50% Injection",
+   "kind": "availability",
+   "count": 2
+  },
+  {
+   "date": "2026-12-29",
+   "drug": "Pentostatin Injection",
+   "kind": "availability",
+   "count": 1
   }
  ]
 }
