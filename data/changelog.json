@@ -2777,6 +2777,12 @@
    "drug": "Pentostatin Injection",
    "kind": "availability",
    "count": 1
+  },
+  {
+   "date": "2026-12-30",
+   "drug": "Sodium Oxybate Solution",
+   "kind": "removed",
+   "from": "discontinuing"
   }
  ]
 }
