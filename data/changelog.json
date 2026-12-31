@@ -2783,6 +2783,12 @@
    "drug": "Sodium Oxybate Solution",
    "kind": "removed",
    "from": "discontinuing"
+  },
+  {
+   "date": "2026-12-31",
+   "drug": "Ibutilide Fumarate Injection",
+   "kind": "new",
+   "to": "discontinuing"
   }
  ]
 }
